@@ -22,6 +22,7 @@ class MyApp extends StatelessWidget {
         // reload" button in a Flutter-supported IDE, or press "r" if you used
         // the command line to start the app).
         //
+        
         // Notice that the counter didn't reset back to zero; the application
         // state is not lost during the reload. To reset the state, use hot
         // restart instead.
@@ -57,6 +58,11 @@ class _MyHomePageState extends State<MyHomePage> {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: <Widget>[
+=======
+            const Text(
+              'Hello World!',
+            style: TextStyle(fontSize: 24),
+            )
             Text(
               'Hello World!',
               style: TextStyle(fontSize: 24),
